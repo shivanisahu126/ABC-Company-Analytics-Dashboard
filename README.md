@@ -26,6 +26,10 @@ Interactive Excel Dashboard by using ABC Company Data
 ​Bonus Allocation: The Sales department secured the highest total year-end bonuses, correlating with strong performance metrics.
 ​Post-Salary Comparison: Post-increment analysis shows Marketing and Sales as the highest-earning sectors, driving the company's competitive compensation strategy.
 
+
+<img width="1918" height="862" alt="image" src="https://github.com/user-attachments/assets/a8496ce6-a72e-4316-af28-970f346bc728" />
+
+
 ​3. Individual Performance Benchmarking
 ​Top Earner: GOURI SAHU.
 ​Entry-Level/Lowest Paid: KOMAL VARMA.
